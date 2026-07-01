@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0196/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 菩薩戒羯磨文釋
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X39/X39n0703.xml
+    old_id: X39n0703
+hash: sha256:08ad32a78f30b49159db56a792d468df99ce2fc27229c898be285e8467140bda
