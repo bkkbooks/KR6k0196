@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0196/v1
 canonical_location: https://kanripo.org/bkk/KR6k0196/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 菩薩戒羯磨文釋
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0196_000.yaml, hash: 'sha256:08ad32a78f30b49159db56a792d468df99ce2fc27229c898be285e8467140bda'}
-  - {seq: 1, filename: KR6k0196_001.yaml, hash: 'sha256:faa4710d78f7eb049965619486a718da598dedc66955fecebf1b112bfb9bd136'}
+  - {seq: 1, filename: KR6k0196_001.yaml, hash: 'sha256:c8e39077ded33008fd474db06c1f711c37ca06c2017df0e7ef3519d434ea181c'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0196_000.markers.yaml, hash: 'sha256:1b065de39122a1b1f309d9f23e5765ac7b1d9fb326fbbca36cd527fdf880066c'}
-  - {seq: 1, role: markers, filename: assets/KR6k0196_001.markers.yaml, hash: 'sha256:11f44131d204b5e03dd4a67f0697d5be71b1eb6b9604b18b4c102b55a1bd6d3e'}
+  - {seq: 1, role: markers, filename: assets/KR6k0196_001.markers.yaml, hash: 'sha256:2e51f05c53288fb721f1e348919bc11961d8ee77430719d3fd56c73e41c8dbd9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 菩薩戒羯磨文釋
   type: juan
   level: 1
-hash: sha256:a2fd97e2148abb6177814885627823e85fe400bb5d8a38ff90c2047a6482c4d0
+hash: sha256:41abdd98cf948a9be5fb199e1c3fe099d21f6b4fc7bf731a608d02d5ae66f261
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
